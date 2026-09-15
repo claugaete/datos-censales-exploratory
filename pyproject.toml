@@ -11,6 +11,7 @@ dependencies = [
     "pyarrow>=25.0.1",
     "ipykernel>=7.3.0",
     "rioxarray>=0.23.0",
+    "tobler>=0.14.0",
 ]
 
 [dependency-groups]
