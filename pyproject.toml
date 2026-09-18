@@ -12,6 +12,8 @@ dependencies = [
     "ipykernel>=7.3.0",
     "rioxarray>=0.23.0",
     "tobler>=0.14.0",
+    "quackosm>=0.18.1",
+    "ipywidgets>=8.1.9",
 ]
 
 [dependency-groups]
