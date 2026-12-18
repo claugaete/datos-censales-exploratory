@@ -14,6 +14,10 @@ dependencies = [
     "tobler>=0.14.0",
     "quackosm>=0.18.1",
     "ipywidgets>=8.1.9",
+    "h3>=4.5.0",
+    "mapclassify>=2.11.0",
+    "folium>=0.20.0",
+    "contextily>=1.7.1",
 ]
 
 [dependency-groups]
